@@ -2,7 +2,7 @@ Verification record — 2026-12-02
 
 Both applications have durable local demo workflows, source code, environment examples,
 Prisma schemas/migrations, CI configuration, deployment documentation, and Dockerfiles.
-No cloud infrastructure has been provisioned. No GitHub upload has occurred yet.
+No cloud infrastructure has been provisioned. Published as a private GitHub repository on 2026-12-02.
 
 PASS: 11 Node/TypeScript tests (authentication, tenant isolation, quotas,
 signed webhook intake, tamper/replay handling, simulated delivery, live-delivery HTTP
@@ -16,4 +16,5 @@ and external end-to-end verification; no live messages or payments were sent.
 Dependency installation audit: zero vulnerabilities on the last successful audit.
 Node 24.22.3; Next.js 16.4.6; Prisma 7.10.1.
 Provider-dependent CI and Docker execution are not claimed as completed.
-GitHub CLI is installed in the sibling work/tooling/gh/bin directory but is not signed in.
+Repository: https://github.com/uddishverma/ping-panda
+GitHub CLI uses workspace-local settings in work/github-cli-auth (not tracked).
