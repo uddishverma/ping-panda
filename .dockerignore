@@ -1,0 +1,7 @@
+node_modules
+.next
+.verify-build
+.git
+data
+.env*
+*.tsbuildinfo
